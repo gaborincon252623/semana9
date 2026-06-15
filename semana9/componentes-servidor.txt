@@ -1,0 +1,25 @@
+COMPONENTES DE UN ENTORNO SERVIDOR
+
+Sistema Operativo:
+Es la base que ejecuta todos los procesos. En este caso, Ubuntu proporciona los recursos 
+del computador (CPU, memoria, almacenamiento) y gestiona los permisos para que el servidor 
+pueda ejecutarse correctamente.
+
+Node.js:
+Es el entorno de ejecución que interpreta y ejecuta código JavaScript en el servidor. 
+Permite que el archivo server.js sea comprendido y ejecutado, proporcionando acceso a 
+funciones del sistema como escuchar puertos y gestionar conexiones de red.
+
+Aplicación server.js:
+Es el código que define la lógica del servidor. Contiene las rutas que responden a 
+solicitudes (/estado y /) y especifica qué datos o mensajes devolver al usuario.
+
+Puerto:
+Es un canal virtual específico (en este caso 3000) que el servidor usa para escuchar 
+solicitudes. Actúa como una "dirección" que permite a los navegadores conectarse. 
+Sin puertos, el servidor no podría recibir conexiones.
+
+Logs:
+Son registros de la actividad del servidor que aparecen en la terminal. Muestran cuándo 
+el servidor inicia, qué solicitudes recibe, si hay errores y otras eventos importantes. 
+Facilitan el monitoreo y la depuración de problemas.
